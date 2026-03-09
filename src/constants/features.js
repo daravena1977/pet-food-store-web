@@ -1,0 +1,18 @@
+export const FEATURES = {
+  balanced_nutrition: { label: 'Nutrición balanceada', icon: 'mdi-scale-balance' },
+  natural_ingredients: { label: 'Ingredientes naturales', icon: 'mdi-leaf' },
+  no_preservatives: { label: 'Sin conservantes artificiales', icon: 'mdi-cancel' },
+  high_protein: { label: 'Alto en proteínas', icon: 'mdi-arm-flex' },
+  grain_free: { label: 'Sin granos', icon: 'mdi-grass' },
+  digestive_health: { label: 'Salud digestiva', icon: 'mdi-stomach' },
+  skin_coat: { label: 'Piel y pelaje sano', icon: 'mdi-paw' },
+  joint_care: { label: 'Cuidado articular', icon: 'mdi-walk' },
+  dental_health: { label: 'Salud dental', icon: 'mdi-tooth' },
+  immune_system: { label: 'Refuerza el sistema inmune', icon: 'mdi-shield-check' },
+  weight_control: { label: 'Control de peso', icon: 'mdi-scale' },
+  senior_formula: { label: 'Fórmula para senior', icon: 'mdi-human-cane' },
+  puppy_kitten: { label: 'Para cachorros / gatitos', icon: 'mdi-baby-face' },
+  omega3: { label: 'Rico en Omega-3', icon: 'mdi-water' },
+  certified: { label: 'Producto certificado', icon: 'mdi-certificate' },
+  free_shipping: { label: 'Envío gratis', icon: 'mdi-truck-fast' },
+}
